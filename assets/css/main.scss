@@ -13,3 +13,190 @@ $max-content-width: {{ site.max_width }};
   "base",
   "distill"
 ;
+
+/* Homepage customisation */
+.academic-subtitle {
+  display: inline-block;
+  line-height: 1.55;
+}
+
+.profile {
+  width: 34%;
+  max-width: 285px;
+  margin-left: 2.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.profile img {
+  width: 100%;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 32px rgba(15, 38, 71, 0.16) !important;
+}
+
+.bio-placeholder {
+  margin: 0 0 2rem;
+  padding: 1.1rem 1.25rem;
+  border-left: 4px solid var(--global-theme-color);
+  background: var(--global-code-bg-color);
+  border-radius: 0 8px 8px 0;
+}
+
+.bio-placeholder-title {
+  margin-bottom: 0.35rem;
+  font-weight: 700;
+}
+
+.bio-placeholder p {
+  margin: 0;
+  font-style: italic;
+  opacity: 0.78;
+}
+
+.academic-card,
+.academic-panel {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 4px 16px rgba(15, 38, 71, 0.05);
+}
+
+.academic-card {
+  padding: 1.2rem 1.3rem;
+}
+
+.academic-card-title,
+.credential-degree {
+  font-weight: 700;
+}
+
+.appointment-card {
+  margin-bottom: 2rem;
+}
+
+.academic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.academic-panel {
+  padding: 1.25rem 1.3rem;
+}
+
+.academic-panel h2 {
+  margin-top: 0;
+  font-size: 1.35rem;
+}
+
+.credential-item + .credential-item {
+  margin-top: 1.05rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.designation-panel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.designation-panel h2 {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.designation-badge {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: var(--global-theme-color);
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.page-intro {
+  margin: -0.25rem 0 2rem;
+  color: var(--global-text-color-light);
+}
+
+.publication-year {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 2.2rem 0 0.85rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.publication-year::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--global-divider-color);
+}
+
+.publication-list {
+  padding-left: 1.65rem;
+}
+
+.publication-list li {
+  margin-bottom: 0.95rem;
+  padding-left: 0.25rem;
+  line-height: 1.62;
+}
+
+.funding-list {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.funding-item {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr);
+  gap: 1.4rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.funding-period {
+  font-weight: 700;
+  color: var(--global-theme-color);
+}
+
+.funding-content h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.04rem;
+  line-height: 1.45;
+}
+
+.funding-content p {
+  margin: 0;
+  color: var(--global-text-color-light);
+  line-height: 1.55;
+}
+
+@media (max-width: 767px) {
+  .profile {
+    float: none !important;
+    width: min(78%, 300px);
+    max-width: none;
+    margin: 0 auto 1.75rem;
+  }
+
+  .academic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .designation-panel {
+    flex-wrap: wrap;
+  }
+
+  .funding-item {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
