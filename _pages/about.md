@@ -20,7 +20,7 @@ social: false
 
 <div class="bio-placeholder" role="note">
   <div class="bio-placeholder-title">Biography</div>
-  <p>[Add a short professional biography here.]</p>
+  <p>Hong Li is a Professor in the Department of Econometrics and Business Statistics at Monash University. His research focuses on longevity risk modeling, insurance economics, and demographic forecasting, with broader interests in actuarial science and data-driven risk management.</p>
 </div>
 
 <h2 id="appointment">Current Appointment</h2>

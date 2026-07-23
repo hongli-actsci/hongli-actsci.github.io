@@ -14,6 +14,13 @@ nav: false
     <div class="funding-content"><h3>Closing the Climate Protection Gap: Insurance Design, Public Backstops, and Financing Costs</h3><p>Principal Investigator · SSHRC Insight Grant · <strong>CAD 120,660</strong></p></div>
   </article>
   <article class="funding-item">
+  <div class="funding-period">2026–2028</div>
+  <div class="funding-content">
+    <h3>When Cyberattacks Strike: How Cyber Insurance Shapes Transparency and Recovery</h3>
+    <p>Principal Investigator · SSHRC Insight Development Grant · <strong>CAD 96,860</strong></p>
+  </div>
+</article>
+  <article class="funding-item">
     <div class="funding-period">2026–2027</div>
     <div class="funding-content"><h3>Climate-Loss Tail Risk and Financing Costs of P&amp;C Insurers</h3><p>Principal Investigator · CIA Academic Research Grant Program and Maple Leaf Research Award · <strong>CAD 25,000</strong></p></div>
   </article>
